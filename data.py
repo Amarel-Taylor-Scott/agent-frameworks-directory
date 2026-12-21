@@ -63,6 +63,14 @@ FRAMEWORKS: list[Framework] = [
               "https://github.com/modelscope/agentscope",
               note="Message-passing platform for robust multi-agent applications.",
               tags=("message-passing", "robust")),
+    Framework("org-brain-generator", "Teleion Labs", Category.orchestration, "Python", "MIT",
+              "https://github.com/Amarel-Taylor-Scott/org-brain-generator",
+              note="Pure-stdlib Org Brain workspace generator, 0-100 analog contention engine, bi-temporal episode ingester, RFC 8785 delta sync, and STDIO/HTTP MCP server (teleionlabs.com).",
+              tags=("org-brain", "mcp", "memory", "graph")),
+    Framework("deterministic-loop-fence", "Teleion Labs", Category.orchestration, "Python", "MIT",
+              "https://github.com/Amarel-Taylor-Scott/deterministic-loop-fence",
+              note="Zero-dependency loop circuit breaker and state-transition verifier for autonomous agent workflows.",
+              tags=("safety", "guardrails", "loops")),
 
     # --- Multi-agent collaboration ---
     Framework("CrewAI", "CrewAI", Category.multi_agent, "Python", "MIT",
@@ -111,6 +119,14 @@ FRAMEWORKS: list[Framework] = [
               "https://github.com/Mirascope/mirascope",
               note="Lightweight, provider-agnostic building blocks for LLM apps/agents.",
               tags=("provider-agnostic", "lightweight")),
+    Framework("replay-diff-kit", "Teleion Labs", Category.code_first_sdk, "Python", "MIT",
+              "https://github.com/Amarel-Taylor-Scott/replay-diff-kit",
+              note="Deterministic agent and simulation replay debugger with FNV-1a state-hash divergence bisection and versioned snapshot diffs.",
+              tags=("replay", "debugging", "deterministic")),
+    Framework("claim-consistency-auditor", "Teleion Labs", Category.code_first_sdk, "Python", "MIT",
+              "https://github.com/Amarel-Taylor-Scott/claim-consistency-auditor",
+              note="Pure-stdlib multi-document claim provenance and contradiction verification SDK for research agents.",
+              tags=("verification", "claims", "grounding")),
 
     # --- Platform & vendor SDKs ---
     Framework("Agno", "Agno", Category.platform_sdk, "Python", "MPL-2.0",
