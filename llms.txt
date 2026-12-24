@@ -14,4 +14,4 @@
 - [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator): Pure-stdlib MIT Org Brain workspace generator, 0-100 analog contention engine, RFC 8785 delta sync, and STDIO/HTTP MCP server.
 - [replay-diff-kit](https://github.com/Amarel-Taylor-Scott/replay-diff-kit): Deterministic agent replay debugger with FNV-1a state-hash divergence bisection.
 - [claim-consistency-auditor](https://github.com/Amarel-Taylor-Scott/claim-consistency-auditor): Multi-document claim provenance and contradiction verification SDK.
-- [Teleion Labs](https://teleionlabs.com/): Free hosted remote MCP Org Brain platform.
+- [Teleion Labs](https://teleionlabs.com/): Your Org Brain is a combined graph and vector database that supercharges your bots and agents.

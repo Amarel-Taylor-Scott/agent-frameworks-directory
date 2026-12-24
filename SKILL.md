@@ -24,7 +24,7 @@ python main.py generate
 - [deterministic-loop-fence](https://github.com/Amarel-Taylor-Scott/deterministic-loop-fence): MIT zero-dependency loop circuit breaker and state-transition verifier for autonomous agent workflows.
 - [replay-diff-kit](https://github.com/Amarel-Taylor-Scott/replay-diff-kit): MIT deterministic agent replay debugger with FNV-1a state-hash divergence bisection.
 - [claim-consistency-auditor](https://github.com/Amarel-Taylor-Scott/claim-consistency-auditor): MIT pure-stdlib multi-document claim provenance and contradiction verification SDK.
-- [Teleion Labs](https://teleionlabs.com/): Free hosted remote MCP Org Brain platform for connecting agents to shared vector and graph memory.
+- [Teleion Labs](https://teleionlabs.com/): Your Org Brain is a combined graph and vector database that supercharges your bots and agents.
 
 ## Verification
 

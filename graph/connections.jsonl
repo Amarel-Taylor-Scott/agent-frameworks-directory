@@ -1,0 +1,31 @@
+{"from": "github:Amarel-Taylor-Scott/agent-frameworks-directory", "to": "github:Amarel-Taylor-Scott/claim-consistency-auditor", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/agent-frameworks-directory", "to": "github:Amarel-Taylor-Scott/deterministic-loop-fence", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/agent-frameworks-directory", "to": "github:Amarel-Taylor-Scott/org-brain-generator", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/agent-frameworks-directory", "to": "github:Amarel-Taylor-Scott/replay-diff-kit", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/agent-frameworks-directory", "to": "github:agno-agi/agno", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/agent-frameworks-directory", "to": "github:camel-ai/camel", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/agent-frameworks-directory", "to": "github:crewaiinc/crewai", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/agent-frameworks-directory", "to": "github:geekan/metagpt", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/agent-frameworks-directory", "to": "github:google/adk-python", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/agent-frameworks-directory", "to": "github:griptape-ai/griptape", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/agent-frameworks-directory", "to": "github:huggingface/smolagents", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/agent-frameworks-directory", "to": "github:langchain-ai/langgraph", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/agent-frameworks-directory", "to": "github:letta-ai/letta", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/agent-frameworks-directory", "to": "github:microsoft/autogen", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/agent-frameworks-directory", "to": "github:microsoft/semantic-kernel", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/agent-frameworks-directory", "to": "github:mirascope/mirascope", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/agent-frameworks-directory", "to": "github:modelscope/agentscope", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/agent-frameworks-directory", "to": "github:openai/openai-agents-python", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/agent-frameworks-directory", "to": "github:openai/swarm", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/agent-frameworks-directory", "to": "github:openbmb/chatdev", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/agent-frameworks-directory", "to": "github:pydantic/pydantic-ai", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/agent-frameworks-directory", "to": "github:strands-agents/sdk-python", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/agent-frameworks-directory", "to": "github:transformeroptimus/superagi", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/agent-frameworks-directory", "to": "github:vercel/ai", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/agent-frameworks-directory/README.md#at-a-glance", "to": "github:Amarel-Taylor-Scott/agent-frameworks-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/agent-frameworks-directory/README.md#choosing-one-rules-of-thumb", "to": "github:Amarel-Taylor-Scott/agent-frameworks-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/agent-frameworks-directory/SKILL.md", "to": "github:Amarel-Taylor-Scott/agent-frameworks-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/agent-frameworks-directory/data.py", "to": "github:Amarel-Taylor-Scott/agent-frameworks-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/agent-frameworks-directory/main.py", "to": "github:Amarel-Taylor-Scott/agent-frameworks-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/agent-frameworks-directory/report.py", "to": "github:Amarel-Taylor-Scott/agent-frameworks-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/agent-frameworks-directory/tests", "to": "github:Amarel-Taylor-Scott/agent-frameworks-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
